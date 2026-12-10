@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VCI Keystone — Ý tưởng hình ảnh logo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --vci: #E84142;               /* đỏ chữ VCI — lấy đúng logo công ty */
+    --k1: #1F2429; --k2: #8E99A6; --k3: #F2A516; --k2l: #C7CED7; /* màu Keystone — đổi theo bộ màu */
+    --head: 'Montserrat', 'Segoe UI', Arial, sans-serif; --body: 'Inter', 'Segoe UI', Arial, sans-serif;
+    --line: #E3E7EC; --muted: #5A6678; --paper: #F5F6F8;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { overflow-x: clip; }
+  body { font-family: var(--body); color: #121820; background: var(--paper); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
+  h1, h2, h3 { font-family: var(--head); letter-spacing: -0.01em; }
+
+  header { background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; padding-top: 8px; padding-bottom: 8px; }
+  header b { font: 700 15px var(--head); }
+  .pick { display: flex; gap: 8px; flex-wrap: wrap; }
+  .pick button { display: flex; align-items: center; gap: 8px; cursor: pointer; border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 5px 12px 5px 6px; font: 600 12px var(--head); color: #333; transition: border-color .2s, background .2s; }
+  .pick button:hover { border-color: #B9C1CD; }
+  .pick button[aria-pressed="true"] { background: #121820; color: #fff; border-color: #121820; }
+  .pick i { display: flex; border-radius: 999px; overflow: hidden; }
+  .pick i b { width: 10px; height: 18px; } .pick i b:first-child { width: 14px; }
+
+  .intro { padding: 64px 0 24px; }
+  .eyebrow { font: 700 12px var(--head); letter-spacing: .18em; text-transform: uppercase; color: var(--vci); }
+  .intro h1 { font-size: clamp(30px, 4vw, 46px); font-weight: 800; margin: 10px 0 12px; }
+  .intro p { color: var(--muted); max-width: 760px; font-size: 17px; }
+  .rule { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 28px; max-width: 760px; }
+  .rule div { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; font-size: 14px; color: var(--muted); }
+  .rule div b { display: block; font: 800 22px var(--head); margin-bottom: 2px; }
+
+  /* Wordmark: VCI đỏ công ty · Keystone màu sản phẩm */
+  .lockup { display: inline-flex; align-items: center; gap: .5em; white-space: nowrap; }
+  .lockup svg { height: 1.7em; width: auto; flex: none; }
+  .wm { font-family: var(--head); line-height: 1; font-size: 1em; }
+  .wm .v { font-weight: 800; color: var(--vci); letter-spacing: .02em; }
+  .wm .k { font-weight: 600; color: var(--k1); }
+  .wm small { display: block; font: 600 .27em/1 var(--head); letter-spacing: .2em; text-transform: uppercase; color: var(--k2); margin-top: .75em; }
+  .dark .wm .k { color: #fff; }
+  .dark .wm small { color: var(--k2l); }
+
+  /* Concept rows */
+  .concepts { display: grid; gap: 24px; padding: 24px 0 80px; }
+  .c { background: #fff; border: 1px solid var(--line); border-radius: 20px; display: grid; grid-template-columns: 280px 1fr; overflow: hidden; }
+  .c-mark { display: grid; place-items: center; padding: 36px; border-right: 1px solid var(--line); position: relative; }
+  .c-mark svg { width: 180px; height: 180px; }
+  .c-no { position: absolute; top: 16px; left: 18px; font: 800 13px var(--head); color: var(--k2); }
+  .c-body { display: grid; grid-template-rows: auto 1fr; }
+  .c-text { padding: 26px 28px 18px; }
+  .c-text h2 { font-size: 22px; color: var(--k1); }
+  .c-text p { color: var(--muted); font-size: 15px; margin-top: 6px; max-width: 700px; }
+  .tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .tags span { font: 600 11px var(--head); padding: 4px 10px; border-radius: 999px; background: var(--paper); color: var(--muted); }
+  .c-uses { display: grid; grid-template-columns: 1.3fr 1.3fr .8fr; border-top: 1px solid var(--line); }
+  .c-uses > div { display: grid; place-items: center; padding: 26px 18px; min-height: 130px; }
+  .c-uses .lockup { font-size: 26px; }
+  .c-uses .dark { background: var(--k1); }
+  .icons { display: flex; align-items: flex-end; gap: 12px; background: var(--paper); }
+  .ico { display: grid; place-items: center; border-radius: 22%; background: var(--k1); }
+  .ico svg { width: 66%; height: 66%; }
+
+  /* Bản trắng của biểu tượng trên nền tối */
+  .w { --k1: #FFFFFF; --k2: var(--k2l); }
+
+  @media (max-width: 900px) {
+    .c { grid-template-columns: 1fr; }
+    .c-mark { border-right: 0; border-bottom: 1px solid var(--line); }
+    .c-uses { grid-template-columns: 1fr; }
+    .rule { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 480px) { .wrap { padding: 0 18px; } .c-uses .lockup { font-size: 21px; } }
+</style>
+</head>
+<body>
+
+<!-- 5 ý tưởng biểu tượng. Màu dùng biến: --k1 chủ đạo, --k2 phụ, --k3 nhấn (viên chốt) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- 1. Chữ K dựng từ dầm thép -->
+    <symbol id="m1" viewBox="0 0 120 120">
+      <path style="fill:var(--k1)" d="M12 14H48V22H42V98H48V106H12V98H18V22H12Z"/>
+      <path style="fill:var(--k3)" d="M50 56 82 14H108L64 68Z"/>
+      <path style="fill:var(--k2)" d="M56 74 70 62 108 106H80Z"/>
+    </symbol>
+    <!-- 2. Nút giàn thép -->
+    <symbol id="m2" viewBox="0 0 120 120">
+      <g style="stroke:var(--k1)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <path d="M12 100H108M12 100 60 26 108 100"/>
+      </g>
+      <g style="stroke:var(--k2)" stroke-width="7" stroke-linecap="round" fill="none">
+        <path d="M60 100V40M60 100 36 63M60 100 84 63"/>
+      </g>
+      <path style="fill:var(--k3)" d="M46 8H74L68 34H52Z"/>
+    </symbol>
+    <!-- 3. Trung tâm kết nối 4 hệ thống -->
+    <symbol id="m3" viewBox="0 0 120 120">
+      <path style="fill:var(--k1)" d="M10 10H52V26H26V52H10Z"/>
+      <path style="fill:var(--k2)" d="M110 10H68V26H94V52H110Z"/>
+      <path style="fill:var(--k2)" d="M10 110H52V94H26V68H10Z"/>
+      <path style="fill:var(--k1)" d="M110 110H68V94H94V68H110Z"/>
+      <path style="fill:var(--k3)" d="M42 40H78L70 80H50Z"/>
+    </symbol>
+    <!-- 4. Mặt cắt dầm I — cánh trên là viên chốt -->
+    <symbol id="m4" viewBox="0 0 120 120">
+      <path style="fill:var(--k3)" d="M10 12H110L98 32H22Z"/>
+      <path style="fill:var(--k2)" d="M50 38H70V82H50Z"/>
+      <path style="fill:var(--k1)" d="M14 88H106V108H14Z"/>
+    </symbol>
+    <!-- 5. Viên chốt 4 lớp: BIM · MES · ERP · AI -->
+    <symbol id="m5" viewBox="0 0 120 120">
+      <path style="fill:var(--k3)" d="M8 10H112L106.4 30H13.6Z"/>
+      <path style="fill:var(--k2)" d="M15.3 36H104.7L99.1 56H20.9Z"/>
+      <path style="fill:var(--k1)" d="M22.6 62H97.4L91.8 82H28.2Z"/>
+      <path style="fill:var(--k1)" d="M29.9 88H90.1L84.5 108H35.5Z"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap">
+    <b>VCI Keystone · Ý tưởng hình ảnh</b>
+    <div class="pick" role="group" aria-label="Màu Keystone"></div>
+  </div>
+</header>
+
+<section class="intro">
+  <div class="wrap">
+    <span class="eyebrow">Phương án hình ảnh mới</span>
+    <h1>5 ý tưởng biểu tượng cho VCI Keystone</h1>
+    <p>Chữ <b style="color:var(--vci)">VCI</b> giữ đúng màu đỏ của logo công ty. Chữ <b style="color:var(--k1)">Keystone</b> và biểu tượng dùng bộ màu riêng của sản phẩm — bấm góc trên bên phải để đổi bộ màu.</p>
+    <div class="rule">
+      <div><b style="color:var(--vci)">VCI</b>Đỏ VCI <code>#E84142</code> — lấy từ chữ VCI trong logo công ty, không đổi.</div>
+      <div><b style="color:var(--k1)">Keystone</b><span data-t="desc"></span></div>
+    </div>
+  </div>
+</section>
+
+<main class="wrap concepts" id="concepts"></main>
+
+<script>
+const P = {
+  a: { name: 'Than chì · Hổ phách', k1: '#1F2429', k2: '#8E99A6', k2l: '#C7CED7', k3: '#F2A516', desc: 'Than chì #1F2429 · Xám thép #8E99A6 · Hổ phách #F2A516 — màu thép và lửa luyện.' },
+  b: { name: 'Xanh dầu · Ngọc', k1: '#0B3C49', k2: '#6FA3AD', k2l: '#A9CDD3', k3: '#2EC4B6', desc: 'Xanh dầu #0B3C49 · Xanh sương #6FA3AD · Ngọc #2EC4B6 — tương phản bổ sung với đỏ VCI.' },
+  c: { name: 'Chàm · Xanh điện', k1: '#1C1F4A', k2: '#8B90C4', k2l: '#BEC2EC', k3: '#19C3D0', desc: 'Chàm #1C1F4A · Tím khói #8B90C4 · Xanh điện #19C3D0 — công nghệ, dữ liệu, AI.' },
+};
+const C = [
+  { id: 'm1', name: 'Chữ K dầm thép', text: 'Chữ K dựng từ một cột thép chữ I. Nét chéo trên là viên chốt màu nhấn — điểm khoá cả kết cấu. Đọc ngay ra "Keystone", rất hợp ngành kết cấu thép.', tags: ['Dễ nhớ', 'Gắn chữ K', 'Ngành thép'] },
+  { id: 'm2', name: 'Nút giàn thép', text: 'Một vì kèo thép: thanh cánh, thanh bụng hội tụ về đỉnh — nơi đặt viên chốt. Nói lên vai trò "điểm nối" của nền tảng giữa các hệ thống.', tags: ['Kết cấu', 'Kết nối', 'Kỹ thuật'] },
+  { id: 'm3', name: 'Trung tâm kết nối', text: 'Bốn khối góc là BIM · MES · ERP · AI, ôm lấy viên chốt ở giữa. Hình vuông chắc chắn, hợp làm icon ứng dụng và ô nhỏ.', tags: ['Nền tảng', '4 hệ thống', 'Icon tốt'] },
+  { id: 'm4', name: 'Mặt cắt dầm I', text: 'Mặt cắt dầm thép chữ I, cánh trên vát thành viên chốt. Tối giản, cứng cáp — nhìn là biết sản phẩm cho nhà máy thép.', tags: ['Tối giản', 'Ngành thép', 'Mạnh'] },
+  { id: 'm5', name: 'Viên chốt 4 lớp', text: 'Cả biểu tượng là một viên đá chốt, xếp từ 4 lớp: BIM ở đáy, rồi MES, ERP, trên cùng là AI. Nền tảng xếp chồng, càng lên càng thông minh.', tags: ['Ý nghĩa rõ', 'Xếp tầng', 'Hình chốt'] },
+];
+const mark = (id, cls = '') => `<svg class="${cls}" viewBox="0 0 120 120"><use href="#${id}"/></svg>`;
+const lockup = (id, sub, cls = '') => `<span class="lockup">${mark(id, cls)}<span class="wm"><span class="v">VCI</span> <span class="k">Keystone</span>${sub ? '<small>Smart Steel Structure Platform</small>' : ''}</span></span>`;
+document.getElementById('concepts').innerHTML = C.map((c, i) => `
+  <article class="c">
+    <div class="c-mark"><span class="c-no">0${i + 1}</span>${mark(c.id)}</div>
+    <div class="c-body">
+      <div class="c-text"><h2>${c.name}</h2><p>${c.text}</p><div class="tags">${c.tags.map(t => `<span>${t}</span>`).join('')}</div></div>
+      <div class="c-uses">
+        <div>${lockup(c.id, true)}</div>
+        <div class="dark">${lockup(c.id, true, 'w')}</div>
+        <div class="icons">
+          <span class="ico" style="width:72px;height:72px">${mark(c.id, 'w')}</span>
+          <span class="ico" style="width:44px;height:44px">${mark(c.id, 'w')}</span>
+          <span class="ico" style="width:28px;height:28px">${mark(c.id, 'w')}</span>
+        </div>
+      </div>
+    </div>
+  </article>`).join('');
+const keys = Object.keys(P);
+document.querySelector('.pick').innerHTML = keys.map(k => `<button type="button" data-k="${k}"><i><b style="background:${P[k].k1}"></b><b style="background:${P[k].k2}"></b><b style="background:${P[k].k3}"></b></i>${P[k].name}</button>`).join('');
+function apply(k) {
+  const p = P[k], r = document.documentElement.style;
+  ['k1', 'k2', 'k2l', 'k3'].forEach(v => r.setProperty('--' + v, p[v]));
+  document.querySelectorAll('[data-t]').forEach(e => e.textContent = p[e.dataset.t]);
+  document.querySelectorAll('[data-k]').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === k));
+  history.replaceState(null, '', '?p=' + k);
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-k]'); if (b) apply(b.dataset.k); });
+const q = new URLSearchParams(location.search).get('p');
+apply(q in P ? q : 'a');
+</script>
+</body>
+</html>
