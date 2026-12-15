@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kế hoạch UAT MES — Nhà máy MTSC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --blue: #1E6FB0; --navy: #0E3A5F; --orange: #D9731A; --orange-bg: #FFF4E6; --green: #2E8B62;
+    --ink: #17212E; --muted: #4A5868; --line: #D9E3EE; --soft: #F4F8FC;
+  }
+  @page { size: A4; margin: 11mm 16mm 10mm; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  html, body { margin: 0; background: #fff; }
+  body { font-family: "Noto Sans", "Segoe UI", Arial, sans-serif; color: var(--ink); font-size: 10pt; line-height: 1.5; }
+  .page { width: 178mm; margin: 0 auto; }
+  h1, h2, .k { font-family: "Be Vietnam Pro", "Segoe UI", sans-serif; }
+  b { font-weight: 700; }
+
+  /* Header */
+  .hdr { display: flex; align-items: center; justify-content: space-between; padding-bottom: 2.6mm; }
+  .hdr img { height: 11mm; width: auto; display: block; }
+  .hdr .vci { height: 7.5mm; }
+  .hdr .tag { font-family: "Be Vietnam Pro"; font-size: 7.5pt; font-weight: 700; letter-spacing: 1.6px; color: var(--muted); text-transform: uppercase; }
+  .bar { height: 1.2mm; border-radius: 1mm; background: linear-gradient(90deg, #8FB9DD, var(--blue) 45%, #E8891E 80%, #C42127); margin-bottom: 4.5mm; }
+
+  h1 { font-size: 18pt; line-height: 1.2; margin: 0; color: var(--navy); font-weight: 800; }
+  .sub { font-size: 10.5pt; color: var(--blue); font-weight: 600; margin: 1mm 0 4mm; font-family: "Be Vietnam Pro"; }
+
+  /* Meta */
+  .meta { display: grid; grid-template-columns: 1.1fr 1.35fr .9fr 1.15fr; border: 1px solid var(--line); border-radius: 2.5mm; overflow: hidden; margin-bottom: 4.5mm; }
+  .meta > div { padding: 2.6mm 3.6mm; border-left: 1px solid var(--line); }
+  .meta > div:first-child { border-left: 0; background: var(--soft); }
+  .meta .k { font-size: 7pt; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--muted); margin-bottom: .8mm; }
+  .meta .v { font-weight: 700; font-size: 10pt; line-height: 1.4; color: var(--navy); }
+  .meta .v small { display: block; font-weight: 500; font-size: 8.8pt; color: var(--muted); }
+
+  /* Sections */
+  h2 { font-size: 12.5pt; color: var(--navy); margin: 0 0 3mm; display: flex; align-items: center; gap: 2.6mm; font-weight: 800; }
+  h2 .no { width: 6.8mm; height: 6.8mm; border-radius: 50%; background: var(--blue); color: #fff; font-size: 9.5pt; display: inline-flex; align-items: center; justify-content: center; }
+  section { margin-bottom: 4mm; }
+
+  /* Nội dung làm việc */
+  .work { margin: 0; padding: 0 0 0 7mm; columns: 2; column-gap: 10mm; }
+  .work li { margin-bottom: 1.1mm; break-inside: avoid; }
+  .work li::marker { color: var(--blue); font-weight: 700; }
+
+  /* Lịch */
+  .day { border: 1px solid var(--line); border-radius: 2.5mm; overflow: hidden; margin-bottom: 3mm; break-inside: avoid; }
+  .day-h { display: flex; align-items: baseline; gap: 3mm; padding: 1.7mm 3.8mm; background: var(--navy); color: #fff; }
+  .day-h .d { font-family: "Be Vietnam Pro"; font-weight: 800; font-size: 11pt; }
+  .day-h .t { font-size: 9pt; opacity: .85; }
+  table { width: 100%; border-collapse: collapse; }
+  .sch td { padding: 1.35mm 3.8mm; border-top: 1px solid var(--line); vertical-align: top; }
+  .sch tr:first-child td { border-top: 0; }
+  .sch td.tm { width: 27mm; font-family: "Be Vietnam Pro"; font-weight: 700; color: var(--blue); white-space: nowrap; }
+  .sch td.who { width: 50mm; color: var(--muted); font-size: 9.2pt; }
+  .sch tr.key td { background: var(--orange-bg); }
+  .sch tr.key td.tm { color: var(--orange); box-shadow: inset 1mm 0 0 var(--orange); }
+  .sch tr.pm td { border-top: 1.5px dashed #B9CDE0; }
+  .sch tr.par td { background: #F2F7FC; }
+  .sch tr.par td.tm { color: var(--green); }
+  .par-tag { display: inline-block; font-family: "Be Vietnam Pro"; font-size: 7pt; font-weight: 700; letter-spacing: .6px; color: #fff; background: var(--green); border-radius: 1mm; padding: 0 1.4mm; margin-right: 1.8mm; vertical-align: .3mm; }
+
+  .hdr .brand { display: flex; align-items: center; gap: 2.6mm; font-family: "Be Vietnam Pro"; font-weight: 800; font-size: 15pt; letter-spacing: 1px; color: var(--navy); }
+  .hdr .brand img { height: 13mm; border-radius: 1.5mm; }
+  .work { columns: 1; }
+  .sch td.who { width: 58mm; }
+  .goal { border-left: 1.2mm solid var(--orange); background: var(--orange-bg); border-radius: 1.5mm; padding: 1.8mm 3.6mm; margin-bottom: 2.4mm; font-size: 9.4pt; line-height: 1.42; }
+  .goal .k { font-size: 7pt; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--orange); margin-bottom: .6mm; }
+  .grp { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm; }
+  .grp > div { border: 1px solid var(--line); border-radius: 2mm; padding: 1.6mm 3mm 1.2mm; }
+  .grp h3 { font-family: "Be Vietnam Pro"; font-size: 9.6pt; font-weight: 800; color: var(--navy); margin: 0 0 .6mm; }
+  .grp h3 span { color: var(--blue); margin-right: 1.4mm; }
+  .grp ul { margin: 0; padding-left: 4mm; font-size: 8.9pt; line-height: 1.38; }
+  .grp li { margin-bottom: .3mm; }
+  .grp li::marker { color: var(--blue); }
+  .sch td small { display: block; color: var(--muted); font-size: 8.4pt; font-weight: 400; line-height: 1.35; }
+  h2 { break-after: avoid; }
+  .sch tr.brk td { background: #F7F9FB; color: var(--muted); font-size: 8.8pt; padding-top: .8mm; padding-bottom: .8mm; }
+  .sch tr.brk td.tm { color: var(--muted); }
+  .sch td { padding-top: 1.1mm; padding-bottom: 1.1mm; }
+  @media screen {
+    body { background: #E9EEF4; padding: 10mm 0; }
+    .page { background: #fff; padding: 13mm 16mm 15mm; width: 210mm; box-shadow: 0 2mm 8mm rgba(14,58,95,.12); }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="hdr">
+    <div class="brand"><img src="../../../_CHUNG/ASSETS/MTSC/logo-mtsc.png" alt="MTSC" /><span>MTSC</span></div>
+    <div class="tag">Kế hoạch UAT · Tháng 12/2026</div>
+    <img class="vci" src="../../../_CHUNG/ASSETS/logo-vci.png" alt="VCI" />
+  </div>
+  <div class="bar"></div>
+
+  <h1>Kế hoạch triển khai UAT hệ thống MES tại nhà máy</h1>
+  <div class="sub">Phân hệ Quản lý sản xuất · Nhà máy MTSC</div>
+
+  <div class="meta">
+    <div><div class="k">Thời gian</div><div class="v">15/12/2026<small>Thứ Ba · 09:30 – 17:00</small></div></div>
+    <div><div class="k">Địa điểm</div><div class="v">Nhà máy MTSC</div></div>
+    <div><div class="k">Kính gửi</div><div class="v">Ban lãnh đạo<small>Nhà máy MTSC</small></div></div>
+    <div><div class="k">Người gửi</div><div class="v">Bùi Xuân Cương<small>VCI · 033.5055.068</small></div></div>
+  </div>
+
+  <section>
+    <h2><span class="no">1</span>Nội dung làm việc</h2>
+    <div class="goal"><div class="k">Mục tiêu</div>Triển khai MES · nắm thực tế xưởng và nhà máy · đánh giá <b>mức đáp ứng của hệ thống</b>.</div>
+    <div class="grp">
+      <div><h3><span>1</span>Giới thiệu, triển khai</h3><ul>
+        <li>Giới thiệu, demo MES.</li>
+        <li>Hướng dẫn lập kế hoạch, giao việc.</li>
+        <li>Hướng dẫn app mobile cho tổ trưởng.</li>
+      </ul></div>
+      <div><h3><span>2</span>Thu thập thông tin</h3><ul>
+        <li>Quy trình sản xuất, công đoạn, tổ.</li>
+        <li>Cách lập kế hoạch, báo cáo hiện nay.</li>
+        <li>Biểu mẫu, báo cáo đang dùng.</li>
+      </ul></div>
+      <div><h3><span>3</span>Ghi nhận vấn đề</h3><ul>
+        <li>Vướng mắc tại xưởng, nhà máy.</li>
+        <li>Điện thoại, mạng tại xưởng.</li>
+      </ul></div>
+      <div><h3><span>4</span>Đánh giá, thống nhất</h3><ul>
+        <li>Mức đáp ứng của hệ thống.</li>
+        <li>Kế hoạch triển khai tiếp theo.</li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="no">2</span>Lịch làm việc</h2>
+
+    <div class="day">
+      <div class="day-h"><span class="d">Thứ Ba, 15/12/2026</span><span class="t">09:30 – 17:00</span></div>
+      <table class="sch">
+        <tr><td class="tm">09:30 – 09:45</td><td>Khai mạc</td><td class="who">Ban lãnh đạo, phòng sản xuất</td></tr>
+        <tr><td class="tm">09:45 – 10:30</td><td>Giới thiệu, demo MES</td><td class="who">Ban lãnh đạo, phòng sản xuất, tổ trưởng</td></tr>
+        <tr><td class="tm">10:30 – 11:00</td><td>Hướng dẫn lập kế hoạch, giao việc</td><td class="who">Phòng sản xuất</td></tr>
+        <tr class="key"><td class="tm">11:00 – 11:45</td><td><b>Trao đổi, thu thập thông tin</b></td><td class="who">Phòng sản xuất, phòng liên quan</td></tr>
+        <tr class="pm"><td class="tm">13:30 – 14:00</td><td>Dự họp đầu giờ chiều tại xưởng</td><td class="who">Tổ trưởng</td></tr>
+        <tr class="key"><td class="tm">14:00 – 15:00</td><td><b>Khảo sát quy trình báo cáo</b></td><td class="who">Tổ trưởng, phòng sản xuất</td></tr>
+        <tr><td class="tm">15:00 – 16:00</td><td>Hướng dẫn app mobile</td><td class="who">Tổ trưởng</td></tr>
+        <tr class="par"><td class="tm">Linh hoạt</td><td><span class="par-tag">NẾU CÒN THỜI GIAN</span>Khảo sát quản lý nhân sự thuê ngoài, thầu phụ; quy trình cấp phát vật tư</td><td class="who">Phụ trách nhân sự, thủ kho</td></tr>
+        <tr class="key"><td class="tm">16:00 – 17:00</td><td><b>Tổng kết, thống nhất bước tiếp theo</b></td><td class="who">Ban lãnh đạo, phòng sản xuất</td></tr>
+      </table>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
