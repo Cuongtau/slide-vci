@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>Giải pháp quản lý Xưởng gia công cơ khí — Chi nhánh Trung Chính</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/white.css" id="theme" />
+
+  <link rel="stylesheet" href="../_CHUNG/CSS/theme.css" />
+  <link rel="stylesheet" href="../_CHUNG/CSS/animations.css" />
+
+  <style>
+    .cv3-top { background: #fff; border-radius: 10px; padding: 16px 32px !important; width: fit-content; margin-left: auto; margin-right: auto; }
+    /* === Giải pháp Xưởng === */
+    .reveal .slide-header h2 { font-size: 54px; margin: 0; line-height: 1.2; }
+    .reveal .slide-header .step-pill { font-size: 22px; }
+    .reveal p.note { font-size: 27px; color: var(--text-soft); margin: 28px 0 0; line-height: 1.5; }
+    .x-panel { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 32px 36px; }
+    .reveal .x-panel h3 { font-size: 34px; margin: 0 0 14px; line-height: 1.25; }
+    .reveal .x-panel p { font-size: 27px; margin: 0; line-height: 1.45; }
+    .reveal .x-panel ul { margin: 0; padding-left: 28px; display: block; }
+    .reveal .x-panel li { font-size: 27px; line-height: 1.45; margin-bottom: 10px; }
+    .x-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+    .x-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+    .x-num { color: var(--brand-primary-2); font-weight: 800; margin-right: 10px; }
+    .x-shared { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin-top: 26px; }
+    .x-shared > div { background: var(--brand-primary); color: #fff; border-radius: 10px; padding: 24px 36px; font-size: 27px; line-height: 1.45; }
+    .x-shared b { font-size: 31px; display: block; }
+    .reveal table.x-t { width: 100%; margin: 0; border-collapse: collapse; background: #fff; font-size: 28px; border: 1px solid var(--border); }
+    .reveal table.x-t th { background: var(--brand-primary); color: #fff; font-size: 26px; font-weight: 700; padding: 18px 24px; text-align: left; border: 0; }
+    .reveal table.x-t td { padding: 20px 24px; border: 0; border-bottom: 1px solid var(--border); vertical-align: middle; line-height: 1.4; }
+    .reveal table.x-t td:first-child { font-weight: 700; color: var(--brand-primary); }
+    .reveal table.x-t .r { text-align: right; font-variant-numeric: tabular-nums; }
+    .x-over { color: var(--brand-red); font-weight: 700; }
+    .x-ok { color: #15803D; font-weight: 700; }
+    .x-flow { width: 100%; height: auto; display: block; font-family: var(--font-body); }
+    .x-src { display: grid; grid-template-columns: 1fr 70px 1.1fr 70px 1fr; align-items: center; }
+    .x-src .arr { text-align: center; font-size: 48px; color: var(--brand-primary-2); }
+    .x-stack { display: grid; gap: 22px; }
+  </style>
+</head>
+
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <section data-background-color="#0E6FA8" class="slide-bg-mesh slide-cover">
+        <div class="cover-v3">
+          <div class="cv3-top">
+            <img src="../_CHUNG/ASSETS/logo-trungchinh.png" alt="Trung Chính" class="cv3-tc" />
+            <img src="../_CHUNG/ASSETS/logo-vci.png" alt="VCI" class="cv3-vci" />
+          </div>
+          <div class="cv3-divider"><span></span></div>
+          <div class="cv3-tag">Đề xuất giải pháp · Chi nhánh</div>
+          <h1 class="cv3-title">Hệ thống quản lý<br />Xưởng gia công cơ khí<br />
+            <span class="cv3-sub">Lệnh sản xuất · Vật tư · Máy móc · Quyết toán</span></h1>
+          <div class="cv3-bot"><span>Kết nối với TC.IMS và TC.EMS</span></div>
+        </div>
+      </section>
+
+      <section class="slide-bg-light">
+        <div class="brand-bar">
+          <div class="logo-tc"><img src="../_CHUNG/ASSETS/logo-trungchinh.png" alt="Trung Chính" /></div>
+          <div class="logo-vci"><img src="../_CHUNG/ASSETS/logo-vci.png" alt="VCI" /></div>
+        </div>
+        <div class="slide-header">
+          <div>
+            <div class="step-pill">Hiện trạng</div>
+            <h2>Xưởng nhận việc từ hai nguồn, làm ba loại việc</h2>
+          </div>
+        </div>
+        <div class="x-src">
+          <div class="x-stack"><div class="x-panel"><h3>Dự án cần VTTC</h3><p>Kho không đủ, phải gia công hoặc chế sửa thêm</p></div><div class="x-panel"><h3>VTTC thu hồi</h3><p>Dự án trả về, cần sửa để dùng lại</p></div></div>
+          <div class="arr">→</div>
+          <div class="x-stack"><div class="x-panel"><h3>Gia công mới</h3><p>Từ vật tư ra VTTC mới</p></div><div class="x-panel"><h3>Chế sửa</h3><p>Sửa hoặc đổi VTTC cũ sang loại khác</p></div><div class="x-panel"><h3>Vệ sinh, bảo dưỡng</h3><p>Làm sạch, phục hồi VTTC</p></div></div>
+          <div class="arr">→</div>
+          <div class="x-panel"><h3>Kết quả cần quản lý</h3><ul><li>Làm xong bao nhiêu, đạt bao nhiêu</li><li>Dùng bao nhiêu vật tư, hao hụt ra sao</li><li>Chi phí của từng lệnh</li></ul></div>
+        </div>
+        <p class="note">Mọi việc trong xưởng đều gắn với một lệnh sản xuất. Đây là mã để theo dõi vật tư, sản lượng và chi phí.</p>
+      </section>
+
+      <section class="slide-bg-light">
+        <div class="brand-bar">
+          <div class="logo-tc"><img src="../_CHUNG/ASSETS/logo-trungchinh.png" alt="Trung Chính" /></div>
+          <div class="logo-vci"><img src="../_CHUNG/ASSETS/logo-vci.png" alt="VCI" /></div>
+        </div>
+        <div class="slide-header">
+          <div>
+            <div class="step-pill">Giải pháp</div>
+            <h2>Sáu phân hệ cho xưởng, dùng chung dữ liệu với TC.IMS và TC.EMS</h2>
+          </div>
+        </div>
+        <div><div class="x-3"><div class="x-panel"><h3><span class="x-num">1</span>BOM và định mức</h3><p>Vật tư chính, vật tư phụ và hao hụt cho từng sản phẩm; quản lý phiên bản</p></div><div class="x-panel"><h3><span class="x-num">2</span>Lệnh sản xuất</h3><p>Lập, duyệt, giao cho tổ, theo dõi tiến độ</p></div><div class="x-panel"><h3><span class="x-num">3</span>Kho xưởng</h3><p>Đề nghị cấp, nhập mua mới, luân chuyển, trả dư, tồn</p></div><div class="x-panel"><h3><span class="x-num">4</span>Vật tư phụ</h3><p>Que hàn, khí, sơn, đá cắt: cấp cho tổ, tồn, báo sắp hết</p></div><div class="x-panel"><h3><span class="x-num">5</span>Máy móc xưởng</h3><p>Tình trạng máy, bảo dưỡng, báo hỏng, sửa chữa</p></div><div class="x-panel"><h3><span class="x-num">6</span>Kết quả và quyết toán</h3><p>Sản lượng, nghiệm thu, nhập kho, hao hụt, chi phí</p></div></div>
+        <div class="x-shared"><div><b>TC.IMS</b>Danh mục VTTC, tồn kho, nhập xuất, điều chuyển</div><div><b>TC.EMS</b>Danh mục máy, vị trí, trạng thái máy</div></div></div>
+      </section>
+
+      <section class="slide-bg-light">
+        <div class="brand-bar">
+          <div class="logo-tc"><img src="../_CHUNG/ASSETS/logo-trungchinh.png" alt="Trung Chính" /></div>
+          <div class="logo-vci"><img src="../_CHUNG/ASSETS/logo-vci.png" alt="VCI" /></div>
+        </div>
+        <div class="slide-header">
+          <div>
+            <div class="step-pill">Quy trình</div>
+            <h2>Một lệnh sản xuất đi qua bảy bước, từ lập lệnh đến quyết toán</h2>
+          </div>
+        </div>
+        <svg class="x-flow" viewBox="0 0 1760 604" role="img" aria-label="Quy trình một lệnh sản xuất"><defs><marker id="ma" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0E6FA8"/></marker><marker id="mr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#CB2330"/></marker><marker id="mg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5B6B7D"/></marker></defs><rect x="1" y="1" width="1758" height="150" fill="#fff" stroke="#E2E8F0"/><text x="24" y="84" font-size="26" font-weight="700" fill="#0E6FA8">Kỹ thuật CN</text><rect x="1" y="151" width="1758" height="150" fill="#EEF2F7" stroke="#E2E8F0"/><text x="24" y="234" font-size="26" font-weight="700" fill="#0E6FA8">PGĐ Chi nhánh</text><rect x="1" y="301" width="1758" height="150" fill="#fff" stroke="#E2E8F0"/><text x="24" y="384" font-size="26" font-weight="700" fill="#0E6FA8">Kho</text><rect x="1" y="451" width="1758" height="150" fill="#EEF2F7" stroke="#E2E8F0"/><text x="24" y="534" font-size="26" font-weight="700" fill="#0E6FA8">Xưởng</text><path d="M455 75H572V172" fill="none" stroke="#0E6FA8" stroke-width="3" marker-end="url(#ma)"/><path d="M670 225H740V322" fill="none" stroke="#0E6FA8" stroke-width="3" marker-end="url(#ma)"/><path d="M800 325V128" fill="none" stroke="#5B6B7D" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#mg)"/><path d="M850 125V322" fill="none" stroke="#5B6B7D" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#mg)"/><path d="M885 375H980V472" fill="none" stroke="#0E6FA8" stroke-width="3" marker-end="url(#ma)"/><path d="M1100 525H1217V128" fill="none" stroke="#0E6FA8" stroke-width="3" marker-end="url(#ma)"/><path d="M1119 75H1050V472" fill="none" stroke="#CB2330" stroke-width="3" stroke-dasharray="9 7" marker-end="url(#mr)"/><path d="M1315 75H1432V322" fill="none" stroke="#0E6FA8" stroke-width="3" marker-end="url(#ma)"/><path d="M1530 375H1647V128" fill="none" stroke="#0E6FA8" stroke-width="3" marker-end="url(#ma)"/><rect x="769.0" y="206" width="112" height="36" fill="#EEF2F7"/><text x="825" y="233" font-size="23" font-weight="600" text-anchor="middle" fill="#44525F">Nếu thiếu</text><rect x="989.0" y="206" width="122" height="36" fill="#EEF2F7"/><text x="1050" y="233" font-size="23" font-weight="600" text-anchor="middle" fill="#CB2330">Không đạt</text><rect x="1404.0" y="206" width="56" height="36" fill="#EEF2F7"/><text x="1432" y="233" font-size="23" font-weight="600" text-anchor="middle" fill="#0E6FA8">Đạt</text><rect x="259" y="25" width="196" height="100" rx="8" fill="#0E6FA8" stroke="#0E6FA8" stroke-width="2"/><text text-anchor="middle" font-size="24" font-weight="600" fill="#fff"><tspan x="357" y="68">1. Lập lệnh</tspan><tspan x="357" y="100">sản xuất</tspan></text><rect x="474" y="175" width="196" height="100" rx="8" fill="#0E6FA8" stroke="#0E6FA8" stroke-width="2"/><text text-anchor="middle" font-size="24" font-weight="600" fill="#fff"><tspan x="572" y="218">2. Duyệt</tspan><tspan x="572" y="250">lệnh</tspan></text><rect x="689" y="325" width="196" height="100" rx="8" fill="#0E6FA8" stroke="#0E6FA8" stroke-width="2"/><text text-anchor="middle" font-size="24" font-weight="600" fill="#fff"><tspan x="787" y="368">3. Kiểm tồn,</tspan><tspan x="787" y="400">cấp vật tư</tspan></text><rect x="689" y="25" width="196" height="100" rx="8" fill="#fff" stroke="#5B6B7D" stroke-width="2" stroke-dasharray="9 7"/><text text-anchor="middle" font-size="24" font-weight="600" fill="#1A1A1A"><tspan x="787" y="68">Đề nghị cấp</tspan><tspan x="787" y="100">hoặc mua</tspan></text><rect x="904" y="475" width="196" height="100" rx="8" fill="#0E6FA8" stroke="#0E6FA8" stroke-width="2"/><text text-anchor="middle" font-size="24" font-weight="600" fill="#fff"><tspan x="1002" y="518">4. Gia công,</tspan><tspan x="1002" y="550">báo kết quả</tspan></text><rect x="1119" y="25" width="196" height="100" rx="8" fill="#0E6FA8" stroke="#0E6FA8" stroke-width="2"/><text text-anchor="middle" font-size="24" font-weight="600" fill="#fff"><tspan x="1217" y="68">5. Nghiệm</tspan><tspan x="1217" y="100">thu</tspan></text><rect x="1334" y="325" width="196" height="100" rx="8" fill="#0E6FA8" stroke="#0E6FA8" stroke-width="2"/><text text-anchor="middle" font-size="24" font-weight="600" fill="#fff"><tspan x="1432" y="368">6. Nhập kho,</tspan><tspan x="1432" y="400">trả vật tư dư</tspan></text><rect x="1549" y="25" width="196" height="100" rx="8" fill="#0E6FA8" stroke="#0E6FA8" stroke-width="2"/><text text-anchor="middle" font-size="24" font-weight="600" fill="#fff"><tspan x="1647" y="68">7. Quyết</tspan><tspan x="1647" y="100">toán</tspan></text></svg><p class="note">Xưởng cùng tham gia nghiệm thu. Quyết toán làm sau nghiệm thu, để số liệu không phải sửa lại khi hàng chưa đạt.</p>
+      </section>
+
+      <section class="slide-bg-light">
+        <div class="brand-bar">
+          <div class="logo-tc"><img src="../_CHUNG/ASSETS/logo-trungchinh.png" alt="Trung Chính" /></div>
+          <div class="logo-vci"><img src="../_CHUNG/ASSETS/logo-vci.png" alt="VCI" /></div>
+        </div>
+        <div class="slide-header">
+          <div>
+            <div class="step-pill">Phân hệ 1 và 2 · BOM, Lệnh sản xuất</div>
+            <h2>Mỗi loại lệnh có cách tính vật tư riêng</h2>
+          </div>
+        </div>
+        <table class="x-t"><thead><tr><th>Loại lệnh</th><th>Đầu vào</th><th>Đầu ra</th><th>Vật tư tính theo</th></tr></thead><tbody><tr><td>Gia công mới</td><td>Thép, vật tư chính, vật tư phụ</td><td>VTTC mới</td><td>BOM đang hiệu lực</td></tr><tr><td>Chế sửa</td><td>VTTC cũ, vật tư bổ sung</td><td>VTTC đổi loại hoặc đổi tình trạng</td><td>Phương án sửa của từng lệnh</td></tr><tr><td>Vệ sinh, bảo dưỡng</td><td>VTTC cũ, vật tư phụ</td><td>VTTC cũ, dùng lại được</td><td>Định mức vật tư phụ</td></tr></tbody></table><div class="x-2" style="margin-top:30px"><div class="x-panel"><h3>BOM</h3><ul><li>Lưu các phiên bản, biết lệnh nào dùng bản nào</li><li>Có tỷ lệ hao hụt để so sánh khi quyết toán</li></ul></div><div class="x-panel"><h3>Lệnh sản xuất</h3><ul><li>Gửi duyệt, thông báo cho Kho và Xưởng</li><li>Đính kèm bản vẽ, in và xuất Excel theo biểu mẫu</li></ul></div></div>
+      </section>
+
+      <section class="slide-bg-light">
+        <div class="brand-bar">
+          <div class="logo-tc"><img src="../_CHUNG/ASSETS/logo-trungchinh.png" alt="Trung Chính" /></div>
+          <div class="logo-vci"><img src="../_CHUNG/ASSETS/logo-vci.png" alt="VCI" /></div>
+        </div>
+        <div class="slide-header">
+          <div>
+            <div class="step-pill">Phân hệ 3 · Kho xưởng</div>
+            <h2>Vật tư đi đâu, tồn kho thay đổi theo đến đó</h2>
+          </div>
+        </div>
+        <table class="x-t"><thead><tr><th>Việc</th><th>Khi nào</th><th>Kho</th><th>Xưởng</th></tr></thead><tbody><tr><td>Đề nghị cấp vật tư</td><td>Tồn không đủ cho lệnh</td><td>Chưa đổi</td><td>Chưa đổi</td></tr><tr><td>Nhập vật tư mua mới</td><td>Hàng mua về</td><td>Tăng</td><td>Chưa đổi</td></tr><tr><td>Chuyển cho xưởng</td><td>Lệnh đã duyệt, bắt đầu làm</td><td>Giảm</td><td>Tăng</td></tr><tr><td>Nhập kết quả gia công</td><td>Hàng nghiệm thu đạt</td><td>Tăng VTTC</td><td>Giảm vật tư đã dùng</td></tr><tr><td>Trả vật tư dư</td><td>Làm xong còn thừa</td><td>Tăng</td><td>Giảm</td></tr></tbody></table><p class="note">Các phiếu đều gửi duyệt và có thông báo. Phiếu cấp vật tư chính luôn ghi rõ thuộc lệnh sản xuất nào.</p>
+      </section>
+
+      <section class="slide-bg-light">
+        <div class="brand-bar">
+          <div class="logo-tc"><img src="../_CHUNG/ASSETS/logo-trungchinh.png" alt="Trung Chính" /></div>
+          <div class="logo-vci"><img src="../_CHUNG/ASSETS/logo-vci.png" alt="VCI" /></div>
+        </div>
+        <div class="slide-header">
+          <div>
+            <div class="step-pill">Phân hệ 4 · Vật tư phụ</div>
+            <h2>Vật tư phụ có hai cách cấp, tùy có đo được theo lệnh hay không</h2>
+          </div>
+        </div>
+        <div class="x-2"><div class="x-panel"><h3>Đo được: cấp theo lệnh</h3><ul><li>Ví dụ: que hàn, sơn, bu lông</li><li>Định mức nằm trong BOM</li><li>Chi phí vào thẳng lệnh sản xuất</li><li>Dùng quá định mức thì thấy ngay ở lệnh đó</li></ul></div><div class="x-panel"><h3>Dùng chung: cấp theo tổ</h3><ul><li>Ví dụ: đá cắt, khí, găng tay</li><li>Tổ nhận và ký theo từng lần cấp</li><li>Cuối tháng chia chi phí cho các lệnh</li><li>Chia theo giờ công hoặc khối lượng</li></ul></div></div>
+        <div class="x-panel" style="margin-top:30px"><h3>Quản lý chung cho cả hai</h3><p>Nhập, cấp, tồn theo từng loại. Đặt mức tồn tối thiểu, xuống dưới mức thì hệ thống báo để mua kịp.</p></div>
+      </section>
+
+      <section class="slide-bg-light">
+        <div class="brand-bar">
+          <div class="logo-tc"><img src="../_CHUNG/ASSETS/logo-trungchinh.png" alt="Trung Chính" /></div>
+          <div class="logo-vci"><img src="../_CHUNG/ASSETS/logo-vci.png" alt="VCI" /></div>
+        </div>
+        <div class="slide-header">
+          <div>
+            <div class="step-pill">Phân hệ 5 · Máy móc xưởng</div>
+            <h2>Biết máy nào đang chạy, máy nào đến hạn bảo dưỡng, máy nào hỏng</h2>
+          </div>
+        </div>
+        <div class="x-3"><div class="x-panel"><h3>Theo dõi máy</h3><ul><li>Danh sách lấy từ TC.EMS, không khai lại</li><li>Tình trạng: đang chạy, chờ việc, bảo dưỡng, hỏng</li><li>Máy đang làm lệnh nào, tổ nào dùng</li></ul></div><div class="x-panel"><h3>Bảo dưỡng</h3><ul><li>Hằng ngày: kiểm tra trước ca, vệ sinh cuối ca</li><li>Định kỳ: đặt theo giờ chạy hoặc theo ngày</li><li>Nhắc trước khi đến hạn</li><li>Lưu phụ tùng đã thay</li></ul></div><div class="x-panel"><h3>Báo hỏng và sửa chữa</h3><ul><li>Tổ báo hỏng kèm ảnh</li><li>Xác nhận tình trạng, chọn tự sửa hoặc thuê ngoài</li><li>Duyệt chi phí, phụ tùng</li><li>Chạy thử, nghiệm thu rồi dùng lại</li></ul></div></div>
+        <p class="note">Máy hỏng được báo cho người giao việc, để chuyển lệnh sang máy khác.</p>
+      </section>
+
+      <section class="slide-bg-light">
+        <div class="brand-bar">
+          <div class="logo-tc"><img src="../_CHUNG/ASSETS/logo-trungchinh.png" alt="Trung Chính" /></div>
+          <div class="logo-vci"><img src="../_CHUNG/ASSETS/logo-vci.png" alt="VCI" /></div>
+        </div>
+        <div class="slide-header">
+          <div>
+            <div class="step-pill">Phân hệ 6 · Kết quả và quyết toán</div>
+            <h2>Quyết toán cho thấy lệnh nào hao hụt vượt định mức</h2>
+          </div>
+        </div>
+        <table class="x-t"><thead><tr><th>Vật tư (kg)</th><th class="r">Đã cấp</th><th class="r">Vào sản phẩm</th><th class="r">Trả lại</th><th class="r">Hao hụt</th><th class="r">Định mức hao hụt</th><th>Kết luận</th></tr></thead><tbody><tr><td>Thép hộp</td><td class="r">1.000</td><td class="r">930</td><td class="r">40</td><td class="r">30</td><td class="r">25</td><td><span class="x-over">Vượt 5 kg</span></td></tr><tr><td>Thép tấm</td><td class="r">400</td><td class="r">372</td><td class="r">18</td><td class="r">10</td><td class="r">12</td><td><span class="x-ok">Trong mức</span></td></tr></tbody></table><p class="note" style="margin-top:16px">Số liệu minh họa. Hao hụt = Đã cấp − Vào sản phẩm − Trả lại.</p><div class="x-2" style="margin-top:30px"><div class="x-panel"><h3>Trước quyết toán</h3><ul><li>Tổ báo số lượng làm xong</li><li>Nghiệm thu: đạt thì nhập kho, chưa đạt thì làm lại</li></ul></div><div class="x-panel"><h3>Chi phí của một lệnh</h3><ul><li>Vật tư chính và vật tư phụ</li><li>Nhân công, máy móc (theo cách tính sẽ thống nhất)</li></ul></div></div>
+      </section>
+
+      <section class="slide-bg-light">
+        <div class="brand-bar">
+          <div class="logo-tc"><img src="../_CHUNG/ASSETS/logo-trungchinh.png" alt="Trung Chính" /></div>
+          <div class="logo-vci"><img src="../_CHUNG/ASSETS/logo-vci.png" alt="VCI" /></div>
+        </div>
+        <div class="slide-header">
+          <div>
+            <div class="step-pill">Triển khai và bước tiếp theo</div>
+            <h2>Làm trước phần chạy trọn một lệnh, và cần thống nhất năm điểm</h2>
+          </div>
+        </div>
+        <div class="x-2"><div class="x-stack"><div class="x-panel"><h3>Giai đoạn 1: chạy trọn một lệnh</h3><ul><li>BOM, lệnh sản xuất</li><li>Kho xưởng, vật tư phụ</li><li>Danh sách máy, tình trạng, báo hỏng</li><li>Nghiệm thu, nhập kho, quyết toán vật tư</li></ul></div><div class="x-panel"><h3>Giai đoạn 2: mở rộng</h3><ul><li>Lịch bảo dưỡng, giờ chạy máy</li><li>Kế hoạch và năng lực xưởng</li><li>Chi phí đầy đủ của từng lệnh</li></ul></div></div><div class="x-panel"><h3>Cần Chi nhánh thống nhất</h3><ul><li><b>Duyệt lệnh:</b> PGĐ duyệt, hay cần GĐ duyệt?</li><li><b>Quyết toán vật tư:</b> Xưởng, Kho hay Kỹ thuật chốt số cuối?</li><li><b>VTTC làm xong:</b> nhập kho rồi điều động, hay giao thẳng dự án?</li><li><b>Định mức:</b> đã có định mức vật tư, hao hụt cho các sản phẩm chính chưa?</li><li><b>Vật tư phụ:</b> hiện đang cấp theo lệnh, theo tổ hay theo tháng?</li></ul></div></div>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+  <script>
+    const deck = new Reveal({
+      hash: true,
+      history: true,
+      controls: true,
+      progress: true,
+      slideNumber: 'c/t',
+      showSlideNumber: 'all',
+      center: true,
+      transition: 'slide',
+      backgroundTransition: 'fade',
+      width: 1920,
+      height: 1080,
+      margin: 0.02,
+      minScale: 0.2,
+      maxScale: 2.0,
+    });
+    deck.initialize();
+  </script>
+
+</body>
+
+</html>

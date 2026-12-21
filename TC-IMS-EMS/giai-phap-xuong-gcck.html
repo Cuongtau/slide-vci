@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>Giải pháp quản lý Xưởng gia công cơ khí — Chi nhánh Trung Chính</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/white.css" id="theme" />
+
+  <link rel="stylesheet" href="../_CHUNG/CSS/theme.css" />
+  <link rel="stylesheet" href="../_CHUNG/CSS/animations.css" />
+
+  <style>
+    .cv3-top { background: #fff; border-radius: 10px; padding: 16px 32px !important; width: fit-content; margin-left: auto; margin-right: auto; }
+    /* === Giải pháp Xưởng === */
+    .reveal .slide-header h2 { font-size: 54px; margin: 0; line-height: 1.2; }
+    .reveal .slide-header .step-pill { font-size: 22px; }
+    .reveal p.note { font-size: 27px; color: var(--text-soft); margin: 28px 0 0; line-height: 1.5; }
+    .x-panel { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 32px 36px; }
+    .reveal .x-panel h3 { font-size: 34px; margin: 0 0 14px; line-height: 1.25; }
+    .reveal .x-panel p { font-size: 27px; margin: 0; line-height: 1.45; }
+    .reveal .x-panel ul { margin: 0; padding-left: 28px; display: block; }
+    .reveal .x-panel li { font-size: 27px; line-height: 1.45; margin-bottom: 10px; }
+    .x-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+    .x-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+    .x-num { color: var(--brand-primary-2); font-weight: 800; margin-right: 10px; }
+    .x-shared { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin-top: 26px; }
+    .x-shared > div { background: var(--brand-primary); color: #fff; border-radius: 10px; padding: 24px 36px; font-size: 27px; line-height: 1.45; }
+    .x-shared b { font-size: 31px; display: block; }
+    .reveal table.x-t { width: 100%; margin: 0; border-collapse: collapse; background: #fff; font-size: 28px; border: 1px solid var(--border); }
+    .reveal table.x-t th { background: var(--brand-primary); color: #fff; font-size: 26px; font-weight: 700; padding: 18px 24px; text-align: left; border: 0; }
+    .reveal table.x-t td { padding: 20px 24px; border: 0; border-bottom: 1px solid var(--border); vertical-align: middle; line-height: 1.4; }
+    .reveal table.x-t td:first-child { font-weight: 700; color: var(--brand-primary); }
+    .reveal table.x-t .r { text-align: right; font-variant-numeric: tabular-nums; }
+    .x-over { color: var(--brand-red); font-weight: 700; }
+    .x-ok { color: #15803D; font-weight: 700; }
+    .x-flow { width: 100%; height: auto; display: block; font-family: var(--font-body); }
+    .x-src { display: grid; grid-template-columns: 1fr 70px 1.1fr 70px 1fr; align-items: center; }
+    .x-src .arr { text-align: center; font-size: 48px; color: var(--brand-primary-2); }
+    .x-stack { display: grid; gap: 22px; }
+  </style>
+</head>
+
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <section data-background-color="#0E6FA8" class="slide-bg-mesh slide-cover">
+        <div class="cover-v3">
+          <div class="cv3-top">
+            <img src="../_CHUNG/ASSETS/logo-trungchinh.png" alt="Trung Chính" class="cv3-tc" />
+            <img src="../_CHUNG/ASSETS/logo-vci.png" alt="VCI" class="cv3-vci" />
+          </div>
+          <div class="cv3-divider"><span></span></div>
+          <div class="cv3-tag">Đề xuất giải pháp · Chi nhánh</div>
+          <h1 class="cv3-title">Hệ thống quản lý<br />Xưởng gia công cơ khí<br />
+            <span class="cv3-sub">Lệnh sản xuất · Vật tư · Máy móc · Quyết toán</span></h1>
+          <div class="cv3-bot"><span>Kết nối với TC.IMS và TC.EMS</span></div>
+        </div>
+      </section>
+
+      <section class="slide-bg-light">
+        <div class="brand-bar">
+          <div class="logo-tc"><img src="../_CHUNG/ASSETS/logo-trungchinh.png" alt="Trung Chính" /></div>
+          <div class="logo-vci"><img src="../_CHUNG/ASSETS/logo-vci.png" alt="VCI" /></div>
+        </div>
+        <div class="slide-header">
+          <div>
+            <div class="step-pill">Giải pháp</div>
+            <h2>Sáu phân hệ giải quyết sáu vấn đề của xưởng</h2>
+          </div>
+        </div>
+        <table class="x-t"><thead><tr><th>Phân hệ</th><th>Vấn đề của xưởng</th><th>Hệ thống giải quyết</th></tr></thead><tbody><tr><td>1. BOM và định mức</td><td>Không có chuẩn để biết cần bao nhiêu vật tư</td><td>Tính sẵn vật tư cho từng sản phẩm</td></tr><tr><td>2. Lệnh sản xuất</td><td>Khó biết việc nào đã duyệt, đang làm đến đâu</td><td>Duyệt, giao việc, theo dõi tiến độ một chỗ</td></tr><tr><td>3. Kho xưởng</td><td>Khó nắm vật tư đã cấp, còn lại và trả về</td><td>Biết tồn ở kho và ở xưởng</td></tr><tr><td>4. Vật tư phụ</td><td>Dùng lặt vặt, khó kiểm soát, dễ hết đột xuất</td><td>Ghi theo lệnh hoặc theo tổ, báo sắp hết</td></tr><tr><td>5. Máy móc xưởng</td><td>Máy hỏng, quá hạn bảo dưỡng làm chậm việc</td><td>Biết tình trạng máy, nhắc bảo dưỡng</td></tr><tr><td>6. Kết quả và quyết toán</td><td>Khó biết hao hụt và chi phí của từng lệnh</td><td>So thực tế với định mức theo từng lệnh</td></tr></tbody></table><p class="note">Dùng chung dữ liệu vật tư với TC.IMS và dữ liệu máy với TC.EMS.</p>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.js"></script>
+  <script>
+    const deck = new Reveal({
+      hash: true,
+      history: true,
+      controls: true,
+      progress: true,
+      slideNumber: 'c/t',
+      showSlideNumber: 'all',
+      center: true,
+      transition: 'slide',
+      backgroundTransition: 'fade',
+      width: 1920,
+      height: 1080,
+      margin: 0.02,
+      minScale: 0.2,
+      maxScale: 2.0,
+    });
+    deck.initialize();
+  </script>
+
+</body>
+
+</html>
